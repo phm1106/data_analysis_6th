@@ -1,10 +1,10 @@
 # input 함수
-# name = input("이름을 입력하세요:")  # * 괄호 안에 안내문구 넣기
-# print(name)
+name = input("이름을 입력하세요:")  # * 괄호 안에 안내문구 넣기
+print(name)
 
 # input 함수의 결과는 항상 문자열
-# age = input("나이를 입력하세요:")
-# print(type(age))
+age = input("나이를 입력하세요:")
+print(type(age))
 
 # 다양한 형변환
 int_number = 30
