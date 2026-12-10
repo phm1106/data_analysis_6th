@@ -8,17 +8,17 @@
 # 충전 후 잔액: 8000
 # 사용 후 잔액: 6500
 
-print("=====실습 1=====")
-current_balance = 3000
-card_num = input("카드 번호를 입력하세요:")
-charge = int(input("충전할 금액을 입력하세요:"))
-print("카드 번호:", card_num)
-current_balance += charge
-print("충전 후 잔액:", current_balance)
+# print("=====실습 1=====")
+# current_balance = 3000
+# card_num = input("카드 번호를 입력하세요:")
+# charge = int(input("충전할 금액을 입력하세요:"))
+# print("카드 번호:", card_num)
+# current_balance += charge
+# print("충전 후 잔액:", current_balance)
 
-use = 1500
-current_balance -= use
-print("사용 후 잔액:", current_balance)
+# use = 1500
+# current_balance -= use
+# print("사용 후 잔액:", current_balance)
 
 
 # ? 2. 두 영상의 재생 시간 합치기
@@ -35,7 +35,7 @@ time_total = time_1 + time_2
 minute = time_total // 60
 second = time_total % 60
 
-print("영상 전체 길이:", minute, "분", second, "초")
+print("영상 전체 길이: " + str(minute) + "분" + str(second) + "초")
 
 
 # ? 3. 평균 점수와 수료 여부 구하기
@@ -51,13 +51,13 @@ print("영상 전체 길이:", minute, "분", second, "초")
 # 점수 평균: 80
 # 수료 여부: False
 
-print("=====실습 3=====")
-writing_score = float(input("필기 점수를 입력하시오:"))
-practical_score = float(input("실습 점수를 입력하시오:"))
-avg_score = (writing_score + practical_score) / 2
-Completion = avg_score >= 80 and practical_score >= 70
+# print("=====실습 3=====")
+# writing_score = float(input("필기 점수를 입력하시오:"))
+# practical_score = float(input("실습 점수를 입력하시오:"))
+# avg_score = (writing_score + practical_score) / 2
+# Completion = avg_score >= 80 and practical_score >= 70
 
-print("필기 점수:", writing_score)
-print("실습 점수:", practical_score)
-print("점수 평균:", avg_score)
-print("수료 여부:", Completion)
+# print("필기 점수:", writing_score)
+# print("실습 점수:", practical_score)
+# print("점수 평균:", avg_score)
+# print("수료 여부:", Completion)
