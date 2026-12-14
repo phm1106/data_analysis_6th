@@ -21,3 +21,21 @@ print(fruit_basket.split(", "))
 
 cafe_menu = "에스프레소 아메리카노 카페라떼"
 print(cafe_menu.split())
+
+# join() 메서드
+split_basket = fruit_basket.split(", ")
+joined_basket = ", ".join(split_basket)
+print("쪼개짐:", split_basket)
+print("다시 붙임:", joined_basket)
+joined_basket_2 = "".join(split_basket)
+print("빈 값으로 붙임:", joined_basket_2)
+joined_basket_3 = "/".join(split_basket)
+print("/로 붙임:", joined_basket_3)
+
+# split()과 join() 함께 사용, replace()와 비교
+fruits = "사과,배,감"
+split = fruits.split(",")
+joined = "/".join(split)
+print("split+join 사용:", joined)
+# * "사과, 배, 감" => "사과/배/감" => 결과는 replace(",", "/")와 동일!
+print("replace 사용:", fruits.replace(",", "/"))
