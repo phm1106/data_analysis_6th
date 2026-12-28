@@ -42,3 +42,29 @@ print(np.where(vals > 85, 1, 0))
 # 다중 조건 결합
 print(vals[(vals > 70) & (vals < 90)])
 print(vals[(vals < 71) | (vals > 90)])
+
+# 합계와 평균
+s = np.array([70, 72, 71, 95, 73])
+print(s.sum())
+print(s.mean())
+
+# 중앙값
+print(np.median(s))
+
+# 촤대 최소
+print(s.max(), s.min())
+
+# 분산, 표쥰편차
+print(round(s.var(), 2))
+print(round(s.std(), 2))
+
+# 넘파이 파일 가져오기
+rpm = np.loadtxt(
+    "data/10_mct_tool.csv",
+    delimiter=",",
+    skiprows=1,
+    usecols=4,
+    encoding="UTF-8",
+)
+
+print(rpm)
